@@ -3,14 +3,32 @@
 * {
   margin: 0;
   padding: 0;
-  
+  box-sizing: border-box;
 }
-
+main{
+    min-height: 88vh;
+}
 body{
-    background-color: black;
-    color: #ffffff;
+    background-color: rgb(255, 255, 255);
+    color: #000000;
     font-family: "Geist Pixel", sans-serif ;
 }
 img{
-    max-width: 40%;
+    max-width: 100%;
+}
+.cards{
+    max-width: 220px;
+}
+.home-header{
+    color: rgb(0, 0, 0);
+    text-align:center ;
+    padding: 20px 0;
+    border-bottom: 2px solid #2c2b2b;
+    margin-bottom: 30px;
+}
+.filter-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
 }
