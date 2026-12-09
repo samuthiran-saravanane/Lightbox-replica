@@ -47,22 +47,6 @@ img{
     transition: all 300ms ease-in-out;
 }
 
-.cards::before{
-    content: "";
-    position: absolute;
-    insert: 0;
-    opacity: 1;
-    background-color: linear-gradient(90deg,rgba(0, 0, 0, 1) 0%, rgba(138, 150, 145, 1) 100%);
-    transition: all 800ms ease-in-out;
-}
-
-
-.cards:hover{
-    color: blue;
-    scale: 0.90;
-    transition: all 150ms ease-in-out;
-}
-
 .cards .contents{
     opacity: 0;
     position: absolute;
@@ -89,3 +73,21 @@ img{
     opacity: 1;
     transition: all 300ms ease-in-out;
 }
+
+.cards:hover::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 1;
+    background-color: linear-gradient(90deg,rgba(0, 0, 0, 1) 0%, rgba(138, 150, 145, 1) 100%);
+    transition: all 300ms ease-in-out;
+    z-index: 1;
+    backdrop-filter: blur(1px);
+} 
+
+.cards:hover{
+    color: blue;
+    scale: 0.90;
+    transition: all 150ms ease-in-out;
+} 
+
